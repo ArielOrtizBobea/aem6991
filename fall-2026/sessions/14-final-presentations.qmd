@@ -10,6 +10,10 @@ This page is a stub. Materials appear here before the meeting.
 
 **What you should be able to do after this meeting.** Present a plan somebody could pick up and execute in January. Know what your team owes AEM 6992 over the break.
 
+## Handouts
+
+[Final presentation brief and rubric](../handouts/final-presentation.qmd)
+
 ## Where to read more
 
 [Adams](https://doi.org/10.4135/9788132108498) ch. 15 on conducting your research, which is mostly about the months after this one.
@@ -30,4 +34,4 @@ Your team's output is submitted before you leave.
 
 ## Due
 
-Final presentation, in class
+Final presentation, in class · Proposal outline, on Canvas by 2:00 pm

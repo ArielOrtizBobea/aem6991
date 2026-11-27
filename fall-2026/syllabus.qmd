@@ -166,9 +166,9 @@ Half the grade is individual and half is team-based.
 | Participation | Individual | Throughout | 20 % |
 | *Individual subtotal* | | | *50 %* |
 | Project description --- up to three pages, presented | Team | Oct 23; talk Oct 28 | 5 % |
-| Proposal outline | Team | Nov 11 | 15 % |
+| Proposal outline | Team | Dec 2, 2:00 pm, on Canvas | 15 % |
 | Final presentation | Team | Dec 2, in class | 10 % |
-| Research proposal, written | Team | Dec 11 | 20 % |
+| Research proposal, written | Team | Dec 14, 4:30 pm | 20 % |
 | *Team subtotal* | | | *50 %* |
 | **Total** | | | **100 %** |
 
@@ -206,13 +206,18 @@ religious observance or documented illness is left out of the average.
 
 ### Midterm (15 %)
 
-**In class on Wednesday, November 18.** Closed note, short answers. No
-notes, slides, phones, laptops or AI tools. It is the whole meeting ---
-there is no session B that week. The date is fixed and will not move.
+**In class on Wednesday, November 18, from 2:00 to 4:00.** A written exam
+in a blue book. Closed note: no notes, slides, calculators, phones,
+laptops, smart watches or AI tools. It is the whole meeting --- there is
+no session B that week. The date is fixed and will not move.
 
-You are given a situation and asked to design the study that would answer
-it. The question. The design, and the assumption carrying it. What data it
-requires. And what would undermine it.
+The exam has five questions worth 20 points each. Each question describes
+a business situation, most with a table or a figure of data, and has five
+short parts. You compute an estimate, state what it means, name the
+assumption it needs and explain what would bias it. One question gives no
+data and asks you to design the study. The exam covers lectures 2, 4 and
+6 to 9. Four practice exams in the same format are shared before the
+exam.
 
 It tests whether you can apply the design vocabulary to a situation you
 have not seen. Prepare by reviewing the research designs from the
@@ -295,8 +300,10 @@ self-critique** · work plan · research ethics · references.
 | **Weak** | Substantial sections restate the prompt or borrow text. The argument does not cohere. |
 | **Unacceptable** | Not submitted, submitted beyond the late policy, or so thin it shows no thought. |
 
-The final presentation is graded on the same scale. It is also graded on
-whether it fits the time allowed and on how the team answers questions.
+The final presentation is graded on the same scale, part by part. It is
+also graded on whether it fits the time allowed and on how the team
+answers questions. The [section below](#final-presentation-10) gives its
+rubric.
 
 Two questions move a grade more than anything else. **Is the claim in the
 first sentence?** And **could it come out the other way?**
@@ -304,6 +311,30 @@ first sentence?** And **could it come out the other way?**
 **Late policy.** Written team deliverables lose 10 % up to 8 hours late,
 50 % from 8 to 72 hours, and are not accepted after 72 hours. Notify me
 before the deadline if something has gone wrong.
+
+### Final presentation (10 %) {#final-presentation-10}
+
+**Each team presents its research proposal at meeting 14, on Wednesday,
+December 2.** The presentations take the whole meeting, from 2:00 to
+4:30. Each team has 10 minutes to present and 4 minutes for questions
+from the room. I stop the talk at 10 minutes.
+
+**Present as you would in a seminar room.** The listener is an expert
+who is hearing your proposal for the first time and judging its
+importance, its soundness and its feasibility. It is recommended that
+every member of the team speaks.
+
+**The presentation is scored out of 100.** Each part is scored on the
+scale above. Excellent earns full points. Adequate earns three quarters
+and weak earns half. A part that is absent earns zero.
+
+{{< include _presentation_rubric.qmd >}}
+
+Parts 1 to 4 score the proposal as the expert hears it. Parts 5 to 8
+score how the team presents it. The [final presentation
+brief](handouts/final-presentation.qmd) says what each part asks for,
+and the [Speaking meeting](sessions/12-speaking.qmd) of November 11
+covers how to prepare.
 
 ## Course schedule
 
@@ -344,8 +375,8 @@ readings, slides, and materials for that day.
 :::
 
 *Thanksgiving recess falls on Wednesday, November 25 --- no class. The
-research proposal is due December 11, to be confirmed against the exam
-schedule.*
+research proposal is due Monday, December 14, at 4:30 pm, the date the
+Registrar assigns to this course for its final deliverable.*
 
 ## Readings and handbooks
 

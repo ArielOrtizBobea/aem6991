@@ -8,15 +8,11 @@ pagetitle: "AEM 6991 · 13 Midterm"
 This page is a stub. Materials appear here before the meeting.
 :::
 
-::: {.callout-warning appearance="simple"}
-**Date not final.** Instructor off campus — the midterm is proctored; arrangements announced by week 10.
-:::
-
-**What you should be able to do after this meeting.** Design a study in writing, under exam conditions, for a situation you have not seen before.
+**What you should be able to do after this meeting.** Read a table or a figure from a study you have not seen before, state what the estimate means, name the assumption it needs and explain what would bias it.
 
 ## Session A · 2:00–3:15
 
-**Midterm.** You are given a situation and asked to design a study to evaluate it, in writing. The question. The design, and the assumption carrying it. What data it requires. And what would undermine it. Closed note: no notes, slides, phones, laptops or AI tools. It tests whether you can apply the design vocabulary to a situation you have not seen. Prepare by reviewing the research designs from the lectures and the assumption each one rests on.
+**Midterm.** Two hours, from 2:00 to 4:00, written by hand in a blue book. The exam has five questions worth 20 points each. Each question describes a business situation, most with a table or a figure of data, and has five short parts. You compute an estimate, state what it means, name the assumption it needs and explain what would bias it. One question gives no data and asks you to design the study. The exam covers lectures 2, 4 and 6 to 9. It is closed note: no notes, slides, calculators, phones, laptops, smart watches or AI tools. All the arithmetic can be done by hand. Prepare with the four practice exams, which have the same format. Write out your answers to a practice exam before you read its model answers.
 
 ## Session B · 3:30–4:30
 
@@ -24,7 +20,7 @@ Every session B opens with a ten-minute team check-in: what you did
 since last week, what is stuck, and who is doing what next. Written
 down, and handed in with that session's work.
 
-No session B. Class ends when you hand the midterm in.
+No session B. The midterm runs from 2:00 to 4:00, and class ends when you hand it in.
 
 Your team's output is submitted before you leave.
 

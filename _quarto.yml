@@ -30,6 +30,8 @@ website:
           contents:
             - text: " 1 Project description"
               href: fall-2026/handouts/project-description.qmd
+            - text: " 3 Final presentation"
+              href: fall-2026/handouts/final-presentation.qmd
         - section: "Part 1 — Getting started"
           contents:
             - text: " 1 Introductions"

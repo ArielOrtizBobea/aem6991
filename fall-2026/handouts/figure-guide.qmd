@@ -11,7 +11,7 @@ editor:
 ::: {.callout-note appearance="simple"}
 This guide goes with [meeting 11](../sessions/11-figures.qmd). Use it
 in session B to critique figures, and run it on every figure in your
-proposal, due December 11, and on every figure in your final
+proposal, due December 14, and on every figure in your final
 presentation.
 :::
 

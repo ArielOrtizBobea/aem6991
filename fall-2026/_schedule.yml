@@ -147,21 +147,23 @@ deliverables:
   - num: 2
     name: "Proposal outline"
     weight: "15 %"
-    due_meeting: 12
-    desc: "The whole proposal as a detailed outline. One topic sentence per paragraph, in order, with the evidence noted underneath — the citation, the number, the figure you will point at. It has to cover the question, the identification strategy and the assumption carrying it, the unit and sample, the data and exactly how you get it, the threats to validity, and the work plan for the spring. Exchanged with a partner team at meeting 12, who referee it. If the argument does not work here, it will not work at 5,000 words."
+    due_meeting: 14
+    when: "on Canvas by 2:00 pm, before your final presentation"
+    desc: "The whole proposal as a detailed outline. One topic sentence per paragraph, in order, with the evidence noted underneath — the citation, the number, the figure you will point at. It has to cover the question, the identification strategy and the assumption carrying it, the unit and sample, the data and exactly how you get it, the threats to validity, and the work plan for the spring. Due on Canvas by 2:00 pm on the day of your final presentation, before class. I give feedback on the talk and on the outline together in the days that follow, before you write the proposal. If the argument does not work here, it will not work at 5,000 words."
 
   - num: 3
     name: "Final presentation"
+    href: fall-2026/handouts/final-presentation.qmd
     weight: "10 %"
     due_meeting: 14
     when: "in class"
-    desc: "The proposal presented to the class in the time allowed, followed by questions from the room."
+    desc: "The proposal presented to the class in 10 minutes, followed by 4 minutes of questions from the room. The brief and the rubric are on the [final presentation](https://arielortizbobea.github.io/aem6991/fall-2026/handouts/final-presentation.html) page."
 
   - num: 4
     name: "Research proposal"
     weight: "20 %"
-    due_date: 2026-12-11
-    desc: "~5 pages, written out from the outline you workshopped and the presentation you gave. The plan somebody could pick up and execute in January."
+    due_date: 2026-12-14
+    desc: "~5 pages, written out from your outline and the presentation you gave, after my feedback on both. The plan somebody could pick up and execute in January. Due on Canvas by 4:30 pm, the date and time the Registrar assigns to this course for its final deliverable."
 
 meetings:
   - num: 1
@@ -374,20 +376,19 @@ meetings:
     books: "[Shapiro](https://shapiro.scholars.harvard.edu/notes-and-lectures), \"How to give an applied micro talk\", short notes written for economists. Winston's lecture [*How to Speak*](https://www.youtube.com/watch?v=Unzc731iCUY) (MIT OpenCourseWare); its first ten minutes cover how to open a talk. [Adams](https://doi.org/10.4135/9788132108498) ch. 16 on presenting."
     chapters: "Adams ch. 16"
     reading: "TBD"
-    due: "Proposal outline · Rate your teammates"
+    due: "Rate your teammates"
 
   - num: 13
     slug: "13-midterm"
     date: 2026-11-18
     part: 5
     title: "Midterm"
-    desc: "The midterm, and nothing else. You are given a situation and asked to design the study that would answer it, in writing. Class ends when you hand it in."
-    goal: "Design a study in writing, under exam conditions, for a situation you have not seen before."
-    a: "**Midterm.** You are given a situation and asked to design a study to evaluate it, in writing. The question. The design, and the assumption carrying it. What data it requires. And what would undermine it. Closed note: no notes, slides, phones, laptops or AI tools. It tests whether you can apply the design vocabulary to a situation you have not seen. Prepare by reviewing the research designs from the lectures and the assumption each one rests on."
-    b: "No session B. Class ends when you hand the midterm in."
+    desc: "The midterm, and nothing else. A two-hour written exam in a blue book: five questions, each a business situation with five short parts. Class ends when you hand it in."
+    goal: "Read a table or a figure from a study you have not seen before, state what the estimate means, name the assumption it needs and explain what would bias it."
+    a: "**Midterm.** Two hours, from 2:00 to 4:00, written by hand in a blue book. The exam has five questions worth 20 points each. Each question describes a business situation, most with a table or a figure of data, and has five short parts. You compute an estimate, state what it means, name the assumption it needs and explain what would bias it. One question gives no data and asks you to design the study. The exam covers lectures 2, 4 and 6 to 9. It is closed note: no notes, slides, calculators, phones, laptops, smart watches or AI tools. All the arithmetic can be done by hand. Prepare with the four practice exams, which have the same format. Write out your answers to a practice exam before you read its model answers."
+    b: "No session B. The midterm runs from 2:00 to 4:00, and class ends when you hand it in."
 
     reading: "TBD"
-    reschedule: "Instructor off campus — the midterm is proctored; arrangements announced by week 10"
 
   - date: 2026-11-25
     note: "Thanksgiving recess — no class"
@@ -405,7 +406,10 @@ meetings:
     books: "[Adams](https://doi.org/10.4135/9788132108498) ch. 15 on conducting your research, which is mostly about the months after this one."
     chapters: "Adams ch. 15"
     reading: "TBD"
-    due: "Final presentation, in class"
+    due: "Final presentation, in class · Proposal outline, on Canvas by 2:00 pm"
+    links:
+      - text: "Final presentation brief and rubric"
+        href: fall-2026/handouts/final-presentation.qmd
 
-  - date: 2026-12-11
-    note: "Research proposal due — the final write-up. Date to be confirmed"
+  - date: 2026-12-14
+    note: "Research proposal due at 4:30 pm, on Canvas — the final write-up"

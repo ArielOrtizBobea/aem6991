@@ -1,0 +1,11 @@
+| Part | Points | What earns full points |
+|:----------|----:|:------------------------------------|
+| 1. Message | 15 | The research question and the answer the team expects are stated in the first minute and again at the close. |
+| 2. Importance | 10 | The talk names who would act on the answer, by role, and what they would do differently. |
+| 3. Soundness | 15 | The approach fits the question. For a causal question, the design, its identifying assumption and the main threat to it are stated, with the team's response to that threat. |
+| 4. Feasibility | 10 | Each dataset has a holder, an access route and a status. The work plan for the spring has dates, and there is a plan B. |
+| 5. Structure | 10 | The room knows the plan of the talk after the opening. A spoken signpost marks each part and each change of speaker. |
+| 6. Slides | 10 | Each slide makes one point. Text and figures are readable from the back of the room. No slide is read aloud. |
+| 7. Delivery and time | 15 | Speakers face the room and speak at a pace the room can follow. The talk ends inside 10 minutes. |
+| 8. Questions | 15 | The team answers the question that was asked, briefly, and says "*I don't know*" when that is true. |
+| **Total** | **100** | |

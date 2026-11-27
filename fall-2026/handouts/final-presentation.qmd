@@ -1,0 +1,146 @@
+---
+title: "Final presentation"
+pagetitle: "AEM 6991 · Final presentation"
+toc: true
+toc-depth: 2
+editor:
+  markdown:
+    wrap: 72
+---
+
+::: {.callout-important appearance="simple"}
+**In class on Wednesday, December 2, from 2:00 to 4:30.** Each team has
+10 minutes to present its research proposal and 4 minutes for questions
+from the room.
+:::
+
+This is the third team deliverable. The written proposal follows on
+December 14 and is graded separately.
+
+**Your detailed proposal outline is due on Canvas the same day, December
+2, by 2:00 pm, before class.** I give feedback on the talk and on the outline together in the days
+that follow, so that you can use both when you write the proposal.
+
+## The assignment in brief
+
+| | |
+|:--|:--|
+| **What** | A presentation of your team's research proposal |
+| **Who** | One presentation per team. It is recommended that every member of the team speaks |
+| **Weight** | 10 % of the course grade. Every member receives the same grade |
+| **When** | Meeting 14, on Wednesday, December 2, from 2:00 to 4:30 |
+| **Time** | 10 minutes to present, 4 minutes of questions from the room, 1 minute to change over |
+| **Audience** | An expert who is hearing your proposal for the first time and judging its importance, its soundness and its feasibility |
+| **Preparation** | The [Speaking meeting](../sessions/12-speaking.qmd) of November 11 covers each part of the rubric below |
+
+## How the day runs
+
+- The presentations take the whole meeting. Nine teams each have a
+  15-minute slot.
+- Five teams present before a 10-minute break at 3:20. Four teams
+  present after it.
+- I stop the talk at 10 minutes.
+- Questions come from the room. Any member of the team may answer.
+
+## Who you are presenting to
+
+Present as you would in a seminar room. The listener is an expert in
+research design who has never seen your setting or your data. They
+decide three things.
+
+| The expert asks | Proposal headings that answer it |
+|:--------------------|:--------------------------|
+| **Importance.** Is the question worth answering? | Research problem · practical justification · what is already known |
+| **Soundness.** Will the approach answer it? | Conceptual model · methodological approach · internal validity · external validity · limitations and self-critique |
+| **Feasibility.** Can this team carry it out in the spring? | Study sample · data and access · work plan · research ethics |
+
+## How it is graded
+
+The presentation is scored out of 100. That score is worth 10 % of the
+course grade, and every member of the team receives it.
+
+{{< include ../_presentation_rubric.qmd >}}
+
+Parts 1 to 4 score the proposal as the expert hears it. Parts 5 to 8
+score how the team presents it.
+
+Each part is scored on the [syllabus
+scale](../syllabus.qmd#what-you-are-graded-against).
+
+| | Share of the points | In a presentation |
+|:-------|:---------|:------------------------------|
+| **Excellent** | All | The part is specific to your project and clear on first hearing. |
+| **Adequate** | Three quarters | The part is there, but it is generic or takes effort to follow. |
+| **Weak** | Half | The part is hard to find in the talk, or a piece of it is missing. |
+| **Unacceptable** | None | The part is absent. |
+
+A talk that is stopped at 10 minutes before it reaches its close loses
+points in parts 1 and 7.
+
+## What each part asks for
+
+### 1. Message (15 points)
+
+- State the research question in one sentence in the first minute.
+- State the answer you expect, with its direction and a rough size.
+- Return to both in the last minute.
+
+### 2. Importance (10 points)
+
+- Name who would act on the answer, by role.
+- Say what they would do differently once they have it.
+- Say what is already known and what your project adds.
+
+### 3. Soundness (15 points)
+
+- Describe the approach with terms the room already knows.
+- For a causal question, name the design and its identifying
+  assumption.
+- Name the main threat to that assumption and how you address it.
+- Say which result would show that your expected answer is wrong.
+
+### 4. Feasibility (10 points)
+
+- For each dataset, give the holder, the access route and its status
+  today.
+- Give the unit of observation, the period and the sample size.
+- Show the work plan for the spring with dates, and the plan B if a
+  dataset does not arrive.
+
+### 5. Structure (10 points)
+
+- Tell the room the plan of the talk after the opening.
+- Mark each new part with a spoken signpost.
+- Hand off between speakers by name and by topic.
+
+### 6. Slides (10 points)
+
+- Give each slide one point, stated in its title.
+- Take off the words you will say.
+- Make every figure readable from the back of the room. The [figure
+  guide](figure-guide.qmd) has the checks.
+
+### 7. Delivery and time (15 points)
+
+- Face the room. Do not read from the slide or from a script.
+- Slow down, and pause after the message and after each figure.
+- Rehearse aloud as a team with a clock until the talk ends inside 10
+  minutes.
+
+### 8. Questions (15 points)
+
+- Answer the question that was asked, in a few sentences.
+- Say "*I don't know*" when it is true, and say how you would find out.
+- Agree before the day who answers which kind of question.
+
+## Six steps to prepare
+
+These close the [Speaking slides](../sessions/12-speaking-slides.html)
+of November 11.
+
+1. Write down who is listening and what they will judge.
+2. State your message in one sentence, in the first minute.
+3. Budget the ten minutes, with a spoken signpost between parts.
+4. Give each slide one point, and take off the words you will say.
+5. Rehearse aloud as a team with a clock.
+6. Agree who answers what, and say "*I don't know*" when it is true.

@@ -1492,7 +1492,7 @@ reproducing it on a public site.
 ::: {.notes}
 Two minutes.
 
-The proposal due December 11 has headings for the conceptual model, the
+The proposal due December 14 has headings for the conceptual model, the
 methodological approach, and data and access. Section 5 covers the first
 two. For the third, plot what you can already get.
 
@@ -1558,7 +1558,7 @@ show where made-up numbers end up.
 Four minutes.
 
 This is the figure guide on one slide. Run it on every figure in the
-proposal before December 11, and on every slide figure before meeting 14.
+proposal before December 14, and on every slide figure before meeting 14.
 Session B runs it on figures that fail it.
 :::
 

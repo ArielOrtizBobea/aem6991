@@ -29,7 +29,7 @@ format:
 
 ## Handouts
 
-[Talk scoring sheet](../handouts/talk-scoring-sheet.qmd)
+[Talk scoring sheet](../handouts/talk-scoring-sheet.qmd) · [Final presentation brief and rubric](../handouts/final-presentation.qmd)
 
 ## Where to read more
 
@@ -49,7 +49,7 @@ Everyone watches the same four recorded talks, and each student scores them on t
 
 ## Due
 
-Proposal outline · Rate your teammates
+Rate your teammates
 
 ::::
 
@@ -122,7 +122,7 @@ Twelve minutes for the section.
 
 ::: {.m12-under .fragment fragment-index=1}
 - Each team has 10 minutes to present and 4 minutes for questions.
-- The presentation is graded against [the rubric in the syllabus](../syllabus.qmd#what-you-are-graded-against).
+- The presentation is graded against [the final presentation rubric](../handouts/final-presentation.qmd).
 
 ::: {.m12-next}
 - **Next**: speakers get question 2 wrong, as an experiment shows.

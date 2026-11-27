@@ -88,7 +88,7 @@ Those still hold.
 
 The writing guide on this meeting's page carries what the slides leave
 out: the genre schematics, the style rules with more examples, and a
-checklist to run before December 2.
+checklist to run before December 4.
 :::
 
 # 1. Your readers
@@ -1412,7 +1412,7 @@ is the order of work that produces one.
 
 - Plan code the same way, from the big picture down to small steps.
 - Every paragraph of the draft has its bullet in the outline.
-- Your proposal outline, due December 2, is pass 2.
+- Your proposal outline, due December 4, is pass 2.
 
 [Meeting 5: "Plan first and work in small steps" and "You write the outline".]{.src}
 
@@ -1433,7 +1433,7 @@ This is how meeting 5 asked you to plan code: decide the structure
 first, then fill in small pieces you can check one at a time.
 
 Pass 3 is the writing, and it comes last. The proposal outline due on
-December 2 is exactly pass 2, which is why it is graded on its own.
+December 4 is exactly pass 2, which is why it is graded on its own.
 :::
 
 ## The 2021 paper rebuilt as an outline
@@ -1581,7 +1581,7 @@ argument.
 Two minutes.
 
 One step per section. The writing guide turns these into a checklist to
-run before you submit the outline on December 2. The two readings are
+run before you submit the outline on December 4. The two readings are
 short and free: Mensh and Kording on structure, and Przeworski and
 Salomon on what a proposal's reader looks for.
 

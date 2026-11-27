@@ -10,7 +10,7 @@ editor:
 
 ::: {.callout-note appearance="simple"}
 This guide goes with [meeting 10](../sessions/10-writing.qmd). Use it
-for the proposal outline, due December 2, and for the written
+for the proposal outline, due December 4, and for the written
 proposal, due December 14. The checklist at the end is the one to run
 before you submit.
 :::
@@ -469,7 +469,7 @@ starts only when the one before it is finished.
    evidence the paragraph will point to: the citation, the number, the
    table or figure. The outline is exhaustive, so every paragraph of the
    draft has its bullet. If you cannot write the bullet, the paragraph
-   has no point yet. The proposal outline due December 2 is this pass.
+   has no point yet. The proposal outline due December 4 is this pass.
 3. **Prose.** Turn each bullet into a paragraph. Open with the bullet's
    point, answer each doubt in the sentence that follows it, open each
    section with a "you are here" sentence, and use precise terms and
@@ -519,7 +519,7 @@ sentences alone, in order. They should give the argument.
 
 ## Checklist before you submit
 
-Run it on the outline on December 2, and again on the proposal.
+Run it on the outline before December 4, and again on the proposal.
 
 - [ ] The title states your question, or your finding, in about ten
       words, with no acronyms.

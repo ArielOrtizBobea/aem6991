@@ -147,9 +147,8 @@ deliverables:
   - num: 2
     name: "Proposal outline"
     weight: "15 %"
-    due_meeting: 14
-    when: "on Canvas by 2:00 pm, before your final presentation"
-    desc: "The whole proposal as a detailed outline. One topic sentence per paragraph, in order, with the evidence noted underneath — the citation, the number, the figure you will point at. It has to cover the question, the identification strategy and the assumption carrying it, the unit and sample, the data and exactly how you get it, the threats to validity, and the work plan for the spring. Due on Canvas by 2:00 pm on the day of your final presentation, before class. I give feedback on the talk and on the outline together in the days that follow, before you write the proposal. If the argument does not work here, it will not work at 5,000 words."
+    due_date: 2026-12-04
+    desc: "The whole proposal as a detailed outline. One topic sentence per paragraph, in order, with the evidence noted underneath — the citation, the number, the figure you will point at. It has to cover the question, the identification strategy and the assumption carrying it, the unit and sample, the data and exactly how you get it, the threats to validity, and the work plan for the spring. Due on Canvas by 11:59 pm on Friday, December 4, two days after your final presentation. I give feedback on the talk and on the outline together in the days that follow, before you write the proposal. If the argument does not work here, it will not work at 5,000 words."
 
   - num: 3
     name: "Final presentation"
@@ -406,10 +405,13 @@ meetings:
     books: "[Adams](https://doi.org/10.4135/9788132108498) ch. 15 on conducting your research, which is mostly about the months after this one."
     chapters: "Adams ch. 15"
     reading: "TBD"
-    due: "Final presentation, in class · Proposal outline, on Canvas by 2:00 pm"
+    due: "Final presentation, in class"
     links:
       - text: "Final presentation brief and rubric"
         href: fall-2026/handouts/final-presentation.qmd
+
+  - date: 2026-12-04
+    note: "Proposal outline due at 11:59 pm, on Canvas"
 
   - date: 2026-12-14
     note: "Research proposal due at 4:30 pm, on Canvas — the final write-up"

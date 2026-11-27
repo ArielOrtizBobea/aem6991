@@ -58,7 +58,7 @@
     <span class="t-desc">A reader can skim, re-read and stop. A listener hears the talk once, at the speaker's pace. Who is listening, the message in one sentence, ten minutes for a research proposal, slides with one point each, delivery, and answering questions.</span></td>
   <td class="hw">Rate your teammates</td></tr>
 
-<tr class="g-first g05"><td class="g-rail" rowspan="4"><span>Delivery</span></td><td>Wed Nov 18</td>
+<tr class="g-first g05"><td class="g-rail" rowspan="5"><span>Delivery</span></td><td>Wed Nov 18</td>
   <td class="topic"><a href="sessions/13-midterm.html">13 · Midterm</a>
     <span class="t-desc">The midterm, and nothing else. A two-hour written exam in a blue book: five questions, each a business situation with five short parts. Class ends when you hand it in.</span></td>
   <td class="hw"></td></tr>
@@ -66,7 +66,8 @@
 <tr><td>Wed Dec 2</td>
   <td class="topic"><a href="sessions/14-final-presentations.html">14 · Final presentations</a>
     <span class="t-desc">Final presentations, and each team reviews another team's work. Then what your team owes AEM 6992 over the break.</span></td>
-  <td class="hw">Final presentation, in class · Proposal outline, on Canvas by 2:00 pm</td></tr>
+  <td class="hw">Final presentation, in class</td></tr>
+<tr class="break-row"><td>Fri Dec 4</td><td>Proposal outline due at 11:59 pm, on Canvas</td><td class="hw"></td></tr>
 <tr class="g-last g05 break-row"><td>Mon Dec 14</td><td>Research proposal due at 4:30 pm, on Canvas — the final write-up</td><td class="hw"></td></tr>
 </tbody>
 </table>

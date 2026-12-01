@@ -1,0 +1,309 @@
+---
+title: "Proposal outline and research proposal"
+pagetitle: "AEM 6991 · Proposal outline and research proposal"
+toc: true
+toc-depth: 2
+editor:
+  markdown:
+    wrap: 72
+---
+
+::: {.callout-important appearance="simple"}
+**The outline is due on Canvas by 11:59 pm on Friday, December 4,** two
+days after your final presentation. **The proposal is due on Canvas by
+4:30 pm on Monday, December 14.** That is the date and time the Registrar
+assigns to this course for its final deliverable.
+:::
+
+The outline and the proposal are the same document at two stages. In
+the outline, each bullet is one paragraph of the proposal, written as
+its topic sentence. The sub-bullets under it list the details that
+paragraph will use. The proposal writes each bullet out as a paragraph.
+I give feedback on the outline and on your
+talk together in the days after December 4, and you write the proposal
+from both.
+
+## The two assignments in brief
+
+| | Proposal outline | Research proposal |
+|:--|:--|:--|
+| **What** | The whole proposal as a detailed outline | The proposal written out from the outline, about five pages |
+| **Who** | One submission per team | One submission per team |
+| **Weight** | 15 % of the course grade | 20 % of the course grade |
+| **Due** | On Canvas by 11:59 pm on Friday, December 4 | On Canvas by 4:30 pm on Monday, December 14 |
+| **Length** | No page limit. One bullet per paragraph of the proposal | Up to five pages for sections 1 to 6. The references and the AI disclosure go on a separate page that does not count |
+| **File** | One PDF, named `Team-A_proposal-outline.pdf` with your team's letter | One PDF, named `Team-A_proposal.pdf` |
+| **Examples** | [Solar farms](proposal-outline-example-solar.qmd) ([PDF](Team-X_proposal-outline.pdf)) and [Target](proposal-outline-example-target.qmd) ([PDF](Team-Y_proposal-outline.pdf)) | [Solar farms](proposal-example-solar.qmd) ([PDF](Team-X_proposal.pdf)) and [Target](proposal-example-target.qmd) ([PDF](Team-Y_proposal.pdf)) |
+
+Every member of the team receives the same grade on both.
+
+The examples carry forward the two hypothetical teams from the
+[project description](project-description.qmd). Team X asks whether
+solar farms lower the prices of nearby homes. Team Y asks whether the
+Target boycotts lowered store visits most where politics matched the
+boycott. You can read each team's project at three stages: the description in October, the outline and the proposal in December. Each paragraph of an example proposal is one bullet of its outline, written out.
+
+## What the documents must contain
+
+The first line of page 1 gives your team letter and a working title.
+The title states your question in about ten words. The second line
+lists every member's full name. A name on that line means the member
+has read the document and agrees with it.
+
+Then use the six sections below, numbered and worded as they are here,
+in this order. They follow the order of an empirical paper from
+[meeting 10](../sessions/10-writing.qmd), with a work plan in place of
+the results.
+
+The syllabus lists [thirteen
+items](../syllabus.qmd#what-you-are-graded-against) that the outline
+and the proposal must cover. Meeting 10 showed them as thirteen
+headings. The six sections hold all thirteen, and the table shows where
+each one goes.
+
+| Section | Paragraphs in the examples | Required items it covers |
+|:--|:-:|:--|
+| 1. Introduction | 4 | Research problem · practical justification · what is already known |
+| 2. Conceptual framework | 1 | Conceptual model |
+| 3. Setting and data | 2 | Study sample · data and access |
+| 4. Empirical strategy | 3 | Methodological approach |
+| 5. Threats to validity | 4 | Internal validity · external validity · limitations and self-critique |
+| 6. Work plan | 2 | Work plan · research ethics |
+| References | | References |
+
+Most of the content is in your project description and in my feedback
+on it.
+
+### 1. Introduction
+
+Write four paragraphs, in this order.
+
+1. **The broad problem.** Open with the problem and who faces it. Say
+   why it matters, what is known and what is missing. Name who acts on
+   the answer, by role, and what they would do if it came out each way.
+   This paragraph is the funnel from meeting 10.
+2. **The research question.** State the question in one sentence ending
+   with a question mark. State the answer you expect, with its
+   direction and a rough size, and the result that would show you were
+   wrong. Give the smallest effect that would change the decision. This
+   is the **minimum relevant effect** from [meeting
+   6](../sessions/06-models-uncertainty.qmd).
+3. **The approach and the data.** Say in one sentence what you compare
+   with what. Name the design and the data, and say how you will know
+   that the answer is valid.
+4. **The closest studies.** Name the two to four published studies
+   closest to yours. For each one, give its setting, its data, its
+   design and its main estimate with units. State once what your
+   project adds. It can be a new setting, a new source of variation or
+   a better design. Cite only works you have opened.
+
+### 2. Conceptual framework
+
+- Draw your causal graph, or describe it in words. Start from your
+  [meeting 2](../sessions/02-causality.qmd#session-b-330430) graph,
+  revised since.
+- Say which arrow your design estimates, and which other paths could
+  produce the same pattern in the data.
+- For a question that does not ask what a change caused, say what
+  drives the quantity you predict, measure or value.
+
+### 3. Setting and data
+
+- Say which units, where, in which years, and how many. Say how you
+  choose them, and which units you drop and why.
+- If you recruit participants, say from where, how many you expect to
+  invite and to complete, and what you pay them.
+- Give the table from your project description, with each row's status
+  updated to today: dataset, holder, unit and period, variables you
+  need, access time and status.
+- Say which datasets you have opened and what you checked in them. A
+  dataset you have named but not opened is the weakest row.
+- Give the date by which you expect to hold every dataset, and your
+  plan B if one does not arrive.
+
+### 4. Empirical strategy
+
+- Name the unit of observation, the outcome and the variable that
+  measures it.
+- For a causal question, name the treatment, the comparison group and
+  the research design. Write the regression you will estimate in words
+  or as an equation, and say which coefficient answers the question.
+- State the **identifying assumption**. It says what must hold for the
+  coefficient to measure the effect.
+- For any other question, say how you will check the answer against
+  something outside your own data, as in section 3 of the [project
+  description](project-description.qmd#approach).
+- Give the **minimum detectable effect** of your design, computed
+  before you collect any data. It is about 2.8 standard errors ([meeting
+  7](../sessions/07-model-failures.qmd), *Power and the minimum
+  detectable effect*). Take the standard error from the closest study,
+  from a pilot, or from a formula. Compare it with the minimum relevant
+  effect in section 1.
+
+### 5. Threats to validity
+
+- Name the main threat to your identifying assumption in [meeting
+  7](../sessions/07-model-failures.qmd)'s terms, such as selection into
+  treatment or omitted variables. Say in which direction it pushes the
+  estimate, and how you will check for it.
+- Name one or two lesser threats, each with its check.
+- Say to which units, places and years your answer applies. Say whether
+  your sample covers the units that the decision in section 1 concerns,
+  and where it does not.
+- State what the design cannot answer, even if everything goes as
+  planned. State the weakest step in your plan and why you keep it.
+
+### 6. Work plan
+
+- Give a dated plan for the spring as a table, from the first data work
+  to the final report. Each row names a task, an output, the member
+  responsible and a date.
+- Put the date for first estimates early enough to change course if the
+  main check in section 5 fails.
+- Repeat the plan B from section 3 with its date.
+- Say whether the project needs an IRB application or a data-use
+  agreement, and the status of each with its date. Use your meeting 4
+  [IRB and DUA checklist](ethics-checklist.qmd).
+- If you collect data from people, give the date the application goes
+  in and the date you need approval. Cornell requires written approval
+  before you recruit anyone.
+- Say how you store data that could identify a person.
+
+### References
+
+List every work you cite, in one consistent citation style. Give each
+work's DOI as a link, in the form `https://doi.org/...`. A source with
+no DOI, such as a news article or a company filing, gets its web
+address. Open each link before you submit and check that it leads to
+the work you cite. A citation to a work that does not exist is treated
+as fabrication under the [AI policy](../syllabus.qmd#ai-policy).
+
+### AI disclosure
+
+After the references, write the three lines from [meeting
+5](../sessions/05-tools-and-ai-slides.html#/what-you-write-down-about-what-you-used):
+the tools you used, what you used them for, and what you checked. If you
+used none, write "**Tools.** None."
+
+## The outline
+
+The outline follows the [writing guide](writing-guide.qmd#write-in-three-passes),
+section 7. It is the second of the three passes. Under each section it
+has two levels of bullets.
+
+1. **Each bullet is one paragraph of the proposal.** Write the
+   paragraph's topic sentence in full. It states the paragraph's point.
+2. **Each sub-bullet is one detail of that paragraph.** List what the
+   paragraph will use to support its point: the citation, the number
+   with its source, the table or figure.
+
+Here is one bullet from section 5 of the [solar
+example](proposal-outline-example-solar.qmd).
+
+> - The main threat is selection into treatment through the choice of
+>   site, which would push our estimate toward a larger loss.
+>   - Developers choose cheap flat land near power lines, often
+>     farmland at the edge of a village. Prices there may already have
+>     been growing more slowly than prices 2 to 5 kilometers away,
+>     closer to the village.
+>   - Check: the event study in section 4. If near and far prices
+>     drifted apart before the farms opened, we report by February 12
+>     that the design cannot separate the farm from the place.
+
+The first line is the topic sentence of one paragraph. The two lines
+under it are the details that paragraph will give. In the proposal,
+the three lines become one paragraph of about 150 words.
+
+Three more rules apply.
+
+- A section gets one bullet for each paragraph it needs.
+- Put each table and figure the proposal will carry under the bullet
+  that points to it. Show the data table in full. For a figure, give
+  its title and say what it will show. Do not draw results you do not
+  have.
+- Count the bullets at the top of page 1. At about 150 words a
+  paragraph, five pages hold about 16 to 18 paragraphs, with one table
+  and one figure. If the count runs past that, cut bullets before you
+  write any prose.
+
+Read the topic sentences alone, in order, before you submit. They
+should give the whole argument.
+
+## The proposal
+
+The proposal turns each bullet of the outline into a paragraph, after my feedback on the outline and on the talk. The [solar](proposal-example-solar.qmd) and [Target](proposal-example-target.qmd) examples show the result.
+
+- Page 1 answers the three questions from [meeting
+  10](../sessions/10-writing.qmd): what you will learn that nobody knows
+  now, why it is worth knowing, and how you will know the answer is
+  valid.
+- The first paragraph is the funnel. It opens on the broad problem and
+  ends on what is missing. The second paragraph opens with your
+  question.
+- Each paragraph opens with its topic sentence.
+- Each section opens with one sentence on where it fits in the
+  argument.
+- The [checklist](writing-guide.qmd#checklist-before-you-submit) at the
+  end of the writing guide is the one to run before you submit, and the
+  [figure guide](figure-guide.qmd#before-you-have-results) says which
+  figures a proposal can carry.
+
+## Format and submission
+
+- Use letter paper, one-inch margins, and 11-point type or larger.
+  Single spacing is fine. Tables and figure labels may use 9-point
+  type.
+- Fit sections 1 to 6 of the proposal, including tables and figures,
+  within five pages. I do not read anything past page 5 except the
+  references and the AI disclosure. Do not add appendices.
+- The outline has no page limit. Its bullet count sets the length of
+  the proposal.
+- One member uploads each PDF to the Canvas group assignment for the
+  team. I do not accept submissions by email.
+- You may resubmit before the deadline. I grade the last submission.
+- The syllabus [late
+  policy](../syllabus.qmd#what-you-are-graded-against) applies. A late
+  submission loses 10 % up to 8 hours late and 50 % from 8 to 72 hours.
+  After 72 hours it is not accepted.
+
+## How they are graded
+
+I score each of the thirteen required items in the table above, in the
+section that holds it. Each item is scored on the [syllabus
+scale](../syllabus.qmd#what-you-are-graded-against): excellent,
+adequate, weak or unacceptable. An excellent item is answered from your
+own project, with the claim in its first sentence and evidence that
+supports it. An item answered with text that would fit any project is
+adequate. An item that is missing is unacceptable.
+
+Two questions move a grade more than anything else. **Is the claim in
+the first sentence?** And **could it come out the other way?**
+
+## Questions students ask
+
+**Can we change our question after the project description?** Yes.
+Record the change and the reason in your team's [decision
+log](../teamwork.qmd#the-decision-log), and say in the outline what
+changed.
+
+**Do we need results?** No. The proposal is a plan. Preliminary
+evidence is optional. Use it only to show that the data exist and can
+answer the question.
+
+**We cannot compute the standard error until we have the data. How do
+we give a minimum detectable effect?** Use the standard error of the
+closest published study, scaled to your sample size, as both examples
+do. An experiment can use a formula and an assumed standard deviation,
+as meeting 7 does. State the assumption, and say when you will replace
+it with your own number.
+
+**Does the work plan replace the team plan?** The work plan covers the
+spring. Name the member responsible for each task, as the team plan
+did. Keep your missed-work steps in your team's records. They do not go
+in the proposal.
+
+**How does the outline relate to the talk on December 2?** The talk
+presents the same argument in ten minutes. The outline is due two days
+later, so you can revise it after the questions from the room. The [final
+presentation](final-presentation.qmd) page maps each part of the talk
+to the required items it draws on.

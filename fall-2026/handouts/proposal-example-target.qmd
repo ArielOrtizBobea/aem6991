@@ -1,0 +1,334 @@
+---
+pagetitle: "AEM 6991 · Example research proposal, Target"
+toc: false
+format:
+  # As in the outline: the web page carries the team line as its title,
+  # and the PDF carries it as the plain lines a student would type.
+  html:
+    title: "Team Y · Did the Target boycotts cut visits most where politics matched?"
+    subtitle: "Lena Park, Marco Silva, Nadia Haddad, Owen Brooks, Priya Natarajan"
+  typst:
+    output-file: Team-Y_proposal.pdf
+    papersize: us-letter
+    margin:
+      x: 1in
+      y: 1in
+    fontsize: 11pt
+    include-in-header:
+      - text: |
+          #set text(font: ("Calibri", "Helvetica Neue", "Arial"))
+          #show table: set text(size: 9pt)
+          #show table.cell: set par(justify: false)
+          #show table.cell: set text(hyphenate: false)
+          #show figure: set block(breakable: false)
+          #set figure(placement: auto)
+          #show link: set text(fill: rgb("#0b5394"))
+format-links:
+  - html
+  - format: typst
+    text: "The PDF as submitted"
+    icon: file-pdf
+editor:
+  markdown:
+    wrap: 72
+---
+
+::: {.content-visible when-format="typst"}
+**Team Y · Did the Target boycotts cut visits most where politics
+matched?**\
+Lena Park, Marco Silva, Nadia Haddad, Owen Brooks, Priya Natarajan
+:::
+
+::: {.content-visible when-format="html"}
+::: {.callout-note appearance="simple"}
+**This is a hypothetical example.** It writes out the [Target
+outline](proposal-outline-example-target.qmd) one paragraph per bullet.
+Each paragraph in sections 1 to 6 opens with its bullet's topic
+sentence, except the first, which is the funnel and ends on its point.
+Each section after the first opens with one sentence on where it fits
+in the argument. The team, its members and the dates of its work are
+invented. So are the estimate and the standard error from the team's
+placebo regression in section 4, because they would come from the
+team's own copy of the visit data. The boycotts, Target's sales
+figures, the data sources and the studies are real. The [solar
+example](proposal-example-solar.qmd) does the same for a town's
+question. The [PDF](Team-Y_proposal.pdf) is the file as the team would
+submit it.
+:::
+:::
+
+## 1. Introduction
+
+Chief executives increasingly take public stances on contested
+political issues, while the public grows more polarized (Hou and
+Poliquin 2023). Target drew boycotts from both sides. In 2023
+conservative shoppers boycotted it over its Pride merchandise. In 2025
+other shoppers boycotted it after it ended its diversity goals. Target's
+comparable store sales, the sales of stores open at least a year, fell
+4.3 percent in the second quarter of 2023. They fell 5.7 percent in the
+first quarter of 2025 (Target Corporation 2023, 2025). In 2023 the
+company said it could not separate the reaction from other causes
+(Associated Press 2023b). After a boycott, a retailer's marketing team
+decides where to spend on promotions. If the lost visits sit where
+politics match the boycott, the team aims promotions at those stores.
+If they do not, it spends nationally. Company sales cannot tell the
+team which stores lost shoppers. We found no published study of either
+Target boycott, or of any retailer boycotted from both sides.
+
+Did the 2023 and 2025 boycotts of Target lower visits to its stores
+most in the counties whose politics matched each boycott? We expect
+visits in 2023 to fall about 5 percent more at stores in the most
+Republican counties than in the most Democratic ones. We expect the gap
+to reverse in 2025. The size comes from the closest study, described
+below. We are wrong if visits fall by the same amount everywhere, or if
+the same counties fall most in both years. We take a gap of 2 percent
+as the smallest that would justify aiming promotions at some stores.
+This is our judgment, and we call it the minimum relevant effect. It is
+under half of either quarter's fall in sales. The answer tells a
+retailer whether the losses from a boycott sit in particular stores.
+
+We compare two groups of Target stores, week by week around each
+boycott. One group is in the most Republican counties, and the other is
+in the most Democratic ones. We call them the Republican group and the
+Democratic group. The design is called difference-in-differences,
+because it subtracts the change in visits in one group from the change
+in the other. The data are weekly visits to each Target store from 2022
+to 2025, counted from phone location data. We add each county's 2020
+presidential vote and median household income. We hold every file. Two
+checks tell us whether the comparison is valid. In the weeks before
+each boycott, the two groups should move together. After the boycotts,
+the gap should flip sign between 2023 and 2025.
+
+The two closest studies each follow a stance on one side of politics.
+In both, the effect is gone within ten weeks. Hou and Poliquin (2023)
+study large retailers whose chief executives backed wider background
+checks for gun purchases in 2019. With phone location data, they find
+that visits to these retailers' stores fell about 3 percent over four
+weeks. Visits fell about 5 percent in the most conservative counties
+and did not change in the most liberal ones. The fall was gone within
+10 weeks. Liaukonytė, Tuchman and Zhu (2023) study Goya after its chief
+executive praised President Trump in 2020. Buyers who supported him
+outweighed the boycott. Sales rose about 22 percent, most in heavily
+Republican counties, and the rise was gone within three weeks. We add
+one retailer boycotted from opposite sides two years apart. It tests
+whether the same stores move in opposite directions.
+
+## 2. Conceptual framework
+
+Before the design, this section sets out why a boycott could lower
+visits more in some counties, and what else could produce the same
+pattern.
+
+A boycott lowers visits most where shoppers share its politics. A shift
+in spending that follows county politics for other reasons can produce
+the same pattern. Figure 1 shows both paths. In the first, shoppers who
+agree with a boycott stay away from Target, and some counties have more
+of them. In the second, household spending moves with county politics
+at every store. An election can move spending by party, and so can a
+change in income. Our design estimates the first path, as the gap
+between the two groups. The path through spending is the main threat,
+and section 5 checks for it.
+
+![County politics affects visits through the boycott and through
+spending. Solid arrows show the gap our design estimates. Dashed arrows
+are the path through spending, the main threat in section
+5.](proposal-example-target-fig1.svg){#fig-graph width="78%" fig-alt="Causal graph. The 2023 and 2025 boycotts lower weekly store visits, more where county politics match the boycott. County politics also shapes household spending, as do the election and inauguration of 2024 and 2025, and household spending affects weekly store visits. The paths through household spending are dashed."}
+
+## 3. Setting and data
+
+Our question needs visits to each Target store, week by week, before
+and after each boycott. Target reports sales for the whole company, so
+we need a count for each store.
+
+The sample is every Target store open from January 2022 to December
+2025 in the most Republican and the most Democratic counties. We rank
+Target's stores by the Republican share of their county's 2020
+presidential vote. The Republican group is the top third of stores,
+and the Democratic group is the bottom third. Ranking stores gives the
+two groups the same number of stores. We also sort the stores into
+thirds by their county's median household income, which we call income
+groups. We drop stores that opened or closed during the window. A
+store's change in visits is then never an opening or a closing.
+
+We hold every dataset. In the visit data we checked that weekly counts
+exist for each Target store and for the comparison chains of section 5.
+Table 1 gives each dataset's holder, coverage, access time and status
+on November 30. The visit data are Advan's Weekly Patterns Plus, which
+counts visits to each store from phone location data. We reach it
+through Dewey, a data platform under Cornell's subscription. The county
+vote comes from the MIT Election Data and Science Lab (2018). Median
+household income comes from the Census Bureau's American Community
+Survey. If the visit data cover too few stores in rural counties, we
+narrow the question to stores in metropolitan counties. We decide by
+January 29.
+
+| Dataset | Holder | Unit and period | Variables we need | Access time | Status |
+|:--|:--|:--|:--|:--|:--|
+| Weekly Patterns Plus (Advan) | Dewey, through Cornell's subscription | Store-week, 2022–2025 | Brand, weekly visits, location | Days | File opened Oct 15. Placebo run Nov 20 |
+| County Presidential Election Returns 2000–2024 | MIT Election Data and Science Lab, public | County, each election | Republican share of the 2020 vote | Now | File opened Oct 12 |
+| American Community Survey, 5-year estimates | U.S. Census Bureau, public | County, 2020–2024 | Median household income | Now | File opened Oct 12 |
+
+: Data and access, as of November 30 {#tbl-data}
+
+## 4. Empirical strategy
+
+This section turns the comparison of the two groups into a regression
+and states what must hold for it to answer the question.
+
+We regress the logarithm of a store's weekly visits on an indicator for
+each week around the boycott, interacted with the Republican group. The
+average of these coefficients over the first four weeks answers the
+question. The unit is one store in one week. Each indicator is a
+variable equal to one in its week, from 20 weeks before the boycott to
+20 weeks after. The week before the boycott is the reference week.
+Interacted with the Republican group, each coefficient is the gap
+between the two groups in that week. A fixed effect, a separate
+intercept, for each store absorbs lasting differences between stores.
+A fixed effect for each week within each income group absorbs changes
+that stores of similar income share. We date the 2023 boycott from the
+week of May 22, when Target pulled some Pride merchandise. The
+merchandise had been on sale since early May, so we drop the weeks
+before May 22 (Associated Press 2023a). We date the 2025 boycott from
+the week of January 20, when Target ended its diversity goals.
+
+The gap measures the difference in the boycott's effect under one
+assumption. Within each income group and without the boycotts, visits
+in the two groups would have followed parallel paths. This is the
+identifying assumption. The 20 weeks before each boycott show whether
+the two groups were already drifting apart. We also ran the regression
+on a placebo date, May 23, 2022, a year before the first boycott.
+Nothing happened that week, and the estimated gap was close to zero.
+Section 5 gives the main threat to the assumption.
+
+Our design can detect a gap of 2.0 percent over four weeks, which
+equals our minimum relevant effect. It is well under the 5 percent gap
+that Hou and Poliquin found. The standard error measures how much an
+estimate would vary from sample to sample. In the placebo regression,
+the standard error of the four-week gap was 0.7 percent. We cluster it
+by county, which allows stores in one county to move together. The
+minimum detectable effect is the smallest true effect the design would
+detect four times in five, at the 5 percent level. It is about 2.8
+standard errors, so 2.8 × 0.7 = 2.0 percent.
+
+## 5. Threats to validity
+
+Sections 1 to 4 assume the design works. This section says what could
+make the estimate wrong, where it applies and what it cannot tell.
+
+The main threat is an omitted variable, a shift in spending that
+follows county politics in the same weeks. It would make our 2025
+estimate too large. An omitted variable is a cause of visits that moves
+with the boycott and is missing from the regression. The 2025 window
+opens in September 2024 and spans the presidential election and the
+inauguration. After either event, shoppers in one party's counties may
+have cut spending at every store. We check this with the same event
+study on other national chains that sell different goods from Target. A
+boycott lowers visits at Target alone, and a general cut lowers them
+everywhere. We leave out any chain that changed its own diversity
+goals, and Nadia delivers the list by December 11. If the gap at those
+chains moves the same way as Target's, we will report it by February
+12. Our 2025 estimate then cannot separate the boycott from a shift in
+spending.
+
+In 2023 Target moved its Pride merchandise to the back of some Southern
+stores, which pushes our 2023 estimate toward zero (Associated Press
+2023a). We expect fewer shoppers to have stayed away from those stores.
+Their visits would then fall less, and the gap between the groups would
+understate the boycott's effect. We cannot observe which stores made
+the change, so we cannot check it.
+
+Our answer applies to a national retailer with shoppers from both
+parties that takes a public stance. It does not apply to a brand whose
+shoppers come mostly from one party, where only one boycott is
+possible. It applies to the stores the visit data cover well. We expect
+these to be mostly in metropolitan counties, and Priya counts them by
+January 29.
+
+Visits measure how many people came, which leaves out how much each of
+them spent. A shopper who kept coming but bought less leaves no trace
+in visits. Every store was exposed to both boycotts, so the design
+measures how much more visits fell in one group than in the other. It
+cannot measure the boycott's total effect on Target. Our weakest step
+is the date each boycott began, because news spread over weeks. We keep
+these dates, and we report the estimate with each start moved a week
+earlier and a week later.
+
+## 6. Work plan
+
+The last section turns the design into dated tasks for the spring.
+
+We will have first estimates for the 2023 boycott by February 12. That
+leaves time to change the design if the check before the boycott fails.
+Table 2 lists each task, its output, the member responsible and the
+date. January goes to the data. Marco cleans the store-weeks for Target
+and the comparison chains. Priya matches each store to its county's
+vote and income, and decides on the plan B by January 29. Owen then
+runs the event study for 2023, with the weeks before the boycott. The
+2025 estimates and the check on other chains follow by March 12. Nadia
+reports the estimates with each start date moved by a week by March 26.
+Lena assembles the draft for the spring course, AEM 6992, by April 23,
+with every member.
+
+The project needs no review by Cornell's Institutional Review Board
+(IRB) and no data-use agreement. The IRB office confirmed on October 9
+that the project needs no application. Weekly Patterns Plus counts
+visits to places and identifies no person. We have no sponsor, and the
+other two sources are public. If a retailer offered to sponsor the
+work, we would first ask whether Cornell's Dewey licence allows
+commercial use.
+
+| Task | Output | Member | By |
+|:--|:--|:--|:--|
+| Store-weeks | Target and comparison chains, 2022–2025, cleaned | Marco | Jan 22 |
+| Counties | Vote share and income matched to every store | Priya | Jan 22 |
+| Coverage | Stores per county type, and the plan B decision | Priya | Jan 29 |
+| First estimates | Event study for 2023, with the weeks before | Owen | Feb 12 |
+| 2025 and the check | Event study for 2025 and for the comparison chains | Owen and Marco | Mar 12 |
+| Dates | The estimates with each start moved a week | Nadia | Mar 26 |
+| Report | Draft for AEM 6992 | Lena, with every member | Apr 23 |
+
+: Work plan for the spring {#tbl-plan}
+
+```{=typst}
+#pagebreak()
+```
+
+## References
+
+Associated Press (2023a). Target pulls some LGBTQ+ merchandise from
+stores ahead of June Pride month after threats to workers. May 23.
+<https://www.wlbt.com/2023/05/23/target-makes-changes-lgbtq-merchandise-june-pride-month-after-threats-workers/>
+
+Associated Press (2023b). Target sales ebb after Pride month shopper
+backlash; company cuts profit outlook for 2023. August 16.
+<https://www.nbcnews.com/business/corporations/target-q2-2023-sales-inflation-pride-month-shopper-backlash-rcna100187>
+
+Hou, Y. and C. W. Poliquin (2023). The effects of CEO activism: Partisan
+consumer behavior and its duration. *Strategic Management Journal*
+44(3): 672–703. <https://doi.org/10.1002/smj.3451>
+
+Liaukonytė, J., A. Tuchman and X. Zhu (2023). Frontiers: Spilling the
+beans on political consumerism: Do social media boycotts and buycotts
+translate to real sales impact? *Marketing Science* 42(1): 11–25.
+<https://doi.org/10.1287/mksc.2022.1386>
+
+MIT Election Data and Science Lab (2018). County presidential election
+returns 2000–2024. Harvard Dataverse.
+<https://doi.org/10.7910/DVN/VOQCHQ>
+
+Target Corporation (2023). Target Corporation reports second quarter
+earnings. Form 8-K, Exhibit 99, August 16.
+<https://www.sec.gov/Archives/edgar/data/27419/000002741923000032/a2023q2ex-99.htm>
+
+Target Corporation (2025). Target Corporation reports first quarter
+earnings. Form 8-K, Exhibit 99, May 21.
+<https://www.sec.gov/Archives/edgar/data/27419/000002741925000096/a2025q1ex-99.htm>
+
+## AI disclosure
+
+**Tools.** ChatGPT (chatgpt.com).\
+**Used for.** Suggesting how to write the event-study regression in
+words. Marking sentences longer than 25 words in our draft.\
+**Checked.** We ran the placebo regression ourselves and redid the
+arithmetic of the minimum detectable effect by hand. We rewrote each
+marked sentence ourselves. We put no Dewey data into the tool.

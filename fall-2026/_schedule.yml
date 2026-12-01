@@ -146,6 +146,7 @@ deliverables:
 
   - num: 2
     name: "Proposal outline"
+    href: fall-2026/handouts/proposal.qmd
     weight: "15 %"
     due_date: 2026-12-04
     desc: "The whole proposal as a detailed outline. One topic sentence per paragraph, in order, with the evidence noted underneath — the citation, the number, the figure you will point at. It has to cover the question, the identification strategy and the assumption carrying it, the unit and sample, the data and exactly how you get it, the threats to validity, and the work plan for the spring. Due on Canvas by 11:59 pm on Friday, December 4, two days after your final presentation. I give feedback on the talk and on the outline together in the days that follow, before you write the proposal. If the argument does not work here, it will not work at 5,000 words."
@@ -160,6 +161,7 @@ deliverables:
 
   - num: 4
     name: "Research proposal"
+    href: fall-2026/handouts/proposal.qmd
     weight: "20 %"
     due_date: 2026-12-14
     desc: "~5 pages, written out from your outline and the presentation you gave, after my feedback on both. The plan somebody could pick up and execute in January. Due on Canvas by 4:30 pm, the date and time the Registrar assigns to this course for its final deliverable."

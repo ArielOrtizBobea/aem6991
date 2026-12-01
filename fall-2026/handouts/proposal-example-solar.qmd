@@ -1,0 +1,317 @@
+---
+pagetitle: "AEM 6991 · Example research proposal, solar farms"
+toc: false
+format:
+  # As in the outline: the web page carries the team line as its title,
+  # and the PDF carries it as the plain lines a student would type.
+  html:
+    title: "Team X · Do solar farms lower nearby home prices in upstate New York?"
+    subtitle: "Ana Torres, Ben Mwangi, Carla Novak, Dev Raman, Eva Lindqvist"
+  typst:
+    output-file: Team-X_proposal.pdf
+    papersize: us-letter
+    margin:
+      x: 1in
+      y: 1in
+    fontsize: 11pt
+    include-in-header:
+      - text: |
+          #set text(font: ("Calibri", "Helvetica Neue", "Arial"))
+          #show table: set text(size: 9pt)
+          #show table.cell: set par(justify: false)
+          #show table.cell: set text(hyphenate: false)
+          #show figure: set block(breakable: false)
+          #set figure(placement: auto)
+          #show link: set text(fill: rgb("#0b5394"))
+format-links:
+  - html
+  - format: typst
+    text: "The PDF as submitted"
+    icon: file-pdf
+editor:
+  markdown:
+    wrap: 72
+---
+
+::: {.content-visible when-format="typst"}
+**Team X · Do solar farms lower nearby home prices in upstate New York?**\
+Ana Torres, Ben Mwangi, Carla Novak, Dev Raman, Eva Lindqvist
+:::
+
+::: {.content-visible when-format="html"}
+::: {.callout-note appearance="simple"}
+**This is a hypothetical example.** It writes out the [solar farm
+outline](proposal-outline-example-solar.qmd) one paragraph per bullet.
+Each paragraph in sections 1 to 6 opens with its bullet's topic
+sentence, except the first, which is the funnel and ends on its point.
+Each section after the first opens with one sentence on where it fits
+in the argument. The team, its members, the dates of its work and what
+each town clerk sent are invented. The data sources, the studies and
+every number taken from them are real. The [PDF](Team-X_proposal.pdf)
+is the file as the team would submit it.
+:::
+:::
+
+## 1. Introduction
+
+Solar farms are spreading across upstate New York. By our count, 431
+solar farms of 1 to 25 megawatts began operating there from 2016 to 2023
+(Fujita et al. 2023). Across the United States, large solar farms made
+up over 60 percent of new solar capacity in 2021 (Elmallah et al. 2023).
+In New York, a town planning board approves each solar farm under 25
+megawatts (New York State Department of Public Service, n.d.). The board
+sets the setback, the distance a solar farm must keep from homes.
+Elmallah et al. cite surveys in which local support for a solar farm
+depends on its expected effect on home values. If sale prices near a
+solar farm fall, a board would set the setback where the loss fades and
+require screening inside it. If they do not fall, a longer setback takes
+land from the solar farm and can cost the town its tax payments.
+Published estimates of the effect on sale prices come from other states,
+and they differ from one state to the next. We found none for New York.
+
+Does a new solar farm lower the sale prices of homes within one
+kilometer of it in upstate New York? We expect those homes to sell for 1
+to 3 percent less once the solar farm operates. The comparison is homes
+2 to 5 kilometers from the same solar farm. The range comes from the two
+closest studies, described below. We are wrong if sale prices near and
+far move together after the solar farm opens. We take a loss of 1
+percent as the smallest that would change a board's setback. This is our
+judgment, and we call it the minimum relevant effect. The answer gives
+New York's planning boards an estimate from their own state.
+
+For each of the 431 solar farms, we compare two changes in sale prices
+from before it opened to after. One is within one kilometer of the solar
+farm, and the other is 2 to 5 kilometers from it. We call these two
+areas the inner ring and the outer ring. The design is called
+difference-in-differences, because it subtracts the change in the outer
+ring from the change in the inner ring. The data are every sale of a
+single-family home within 5 kilometers of those solar farms from 2012 to
+2025. A national database gives each solar farm's location and first
+year of operation. We hold both files. The years before each solar farm
+opened tell us whether the comparison is valid. If sale prices in the
+two rings had already drifted apart, the outer ring is a poor guide to
+the inner ring.
+
+The two closest studies find that homes near a solar farm sell for 1.5
+to 3.6 percent less, and neither covers New York. Elmallah et al. (2023)
+study 1,522 solar farms and about 1.8 million sales in California,
+Connecticut, Massachusetts, Minnesota, New Jersey and North Carolina.
+Homes within half a mile sold for 1.5 percent less than homes 2 to 4
+miles away (their Table 4). From half a mile to one mile, the loss was
+0.8 percent. Their estimates by state run from a loss of 5.8 percent in
+North Carolina to a gain of 0.9 percent in California (their Table 5).
+Gaur and Lang (2023) study Massachusetts and Rhode Island. There, homes
+within 0.6 miles sold for 1.5 to 3.6 percent less after a solar farm was
+built. The loss came mostly where the solar farm replaced farmland or
+forest. With estimates this far apart, a New York board cannot borrow
+another state's number. We add an estimate for upstate New York, for the
+solar farms its town boards approve.
+
+## 2. Conceptual framework
+
+Before the design, this section sets out why a solar farm could lower
+nearby sale prices, and what else could produce the same pattern.
+
+A solar farm can lower nearby sale prices through the view of its panels
+and the loss of open land. The site a developer chooses can produce the
+same pattern on its own. Figure 1 shows the two paths. In the first,
+buyers pay less for a home that looks onto panels or has lost the fields
+around it. In the second, the site itself drives sale prices. We expect
+developers to choose cheap, flat land near power lines, often farmland
+at the edge of a village. Sale prices on such land may grow more slowly
+for reasons unrelated to the solar farm. Our design estimates the first
+path. The second path is the main threat to the design, and section 5
+checks for it.
+
+![Where a solar farm is built affects nearby sale prices through two paths. Solid arrows show the path our design estimates. The dashed arrow is the main threat, checked in section 5.](proposal-example-solar-fig1.svg){#fig-graph width="78%" fig-alt="Causal graph. The site, cheap flat land near power lines, leads developers to build a solar farm there. The solar farm changes the view and removes open land, which lowers nearby sale prices. A dashed arrow runs from the site straight to sale prices, labelled slower price growth."}
+
+## 3. Setting and data
+
+Our question needs sales near and far from each solar farm, before and
+after it opens. County averages would mix the two rings, so we need each
+sale with its location and date.
+
+The sample is every arm's-length sale of a single-family home within 5
+kilometers of the 431 solar farms, from 2012 to 2025. These are the
+solar farms of 1 to 25 megawatts that began operating in upstate New
+York from 2016 to 2023. In an arm's-length sale the buyer and seller are
+not related, so we drop sales between family members. Upstate means the
+state outside New York City, Long Island, Westchester and Rockland.
+These are the solar farms that town planning boards approve. We also
+drop homes sold twice within one year, because work done between the two
+sales changes the home. Ben will report the number of sales in each ring
+by January 22, once the file is clean.
+
+We hold the sales records and the solar farm database. Of the 20 town
+clerks we asked, 11 have sent the date their board approved each solar
+farm. Table 1 gives each dataset's holder, coverage, access time and
+status on November 30. The sales records come from ATTOM through Dewey,
+a data platform under Cornell's subscription. In them we checked that
+price, date, coordinates, floor area and year built are present for
+every year from 2012. The solar farm database gives each solar farm's
+outline, capacity and first year of operation (Fujita et al. 2023). The
+approval dates serve one description in section 4. If fewer than 15
+towns have sent them by January 15, we drop that description, and the
+main design is unchanged.
+
+| Dataset | Holder | Unit and period | Variables we need | Access time | Status |
+|:--|:--|:--|:--|:--|:--|
+| Real Estate Transaction Data (ATTOM) | Dewey, through Cornell's subscription | Sale, 2012–2025 | Price, date, location, size, year built, property type | Days | File opened Oct 16. Described Nov 6 |
+| U.S. Large-Scale Solar Photovoltaic Database, version 4.0 | U.S. Geological Survey and Berkeley Lab, public | Solar farm, operating through 2025 | Outline, capacity, first year of operation | Now | File opened Oct 12 |
+| Planning board minutes | Town clerks, public | Board meeting | Date each solar farm was approved | Weeks | Dates received from 11 of 20 towns by Nov 25 |
+
+: Data and access, as of November 30 {#tbl-data}
+
+## 4. Empirical strategy
+
+This section turns the comparison of the two rings into a regression and
+states what must hold for it to answer the question.
+
+We regress the logarithm of the sale price on an indicator for the inner
+ring after opening. Its coefficient answers the question. The unit is
+one sale. The indicator is a variable equal to one for a sale in the
+inner ring after the solar farm began operating, and zero otherwise. We
+drop homes 1 to 2 kilometers away, where Elmallah et al. still find a
+loss. We also drop sales in the two years before each opening, when
+construction may affect sale prices. A fixed effect, a separate
+intercept, for each solar farm and ring absorbs lasting differences
+between the rings. A fixed effect for each solar farm and year absorbs
+changes the two rings share. We control for the floor area and age of
+each home. Solar farms opened in different years, so we build one
+comparison for each solar farm and stack them, as Elmallah et al. do. A
+solar farm that opened earlier then never serves as a comparison for a
+later one (Baker et al. 2026).
+
+The coefficient measures the effect of the solar farm under one
+assumption. Without the solar farm, sale prices in the inner ring would
+have followed the same trend as in the outer ring. This is the
+identifying assumption. Both rings surround the same solar farm, so they
+share a local housing market. We test the assumption with the years
+before each opening. We estimate the gap between the rings for each year
+before and after the opening, a version of the design called an event
+study. Before the opening, the yearly gaps should be close to zero.
+Section 5 gives the main reason they might not be.
+
+With 431 solar farms, our design can detect a loss of about 3 percent,
+which is larger than our minimum relevant effect of 1 percent. The
+standard error measures how much an estimate would vary from sample to
+sample. The minimum detectable effect is the smallest true effect the
+design would detect four times in five, at the 5 percent level. It is
+about 2.8 standard errors. Elmallah et al. report a standard error of
+0.63 percent from 1,522 solar farms. We assume the standard error grows
+with the square root of the smaller number of solar farms. Ours is then
+0.63 × √(1,522 / 431) = 1.2 percent. The minimum detectable effect is
+then 2.8 × 1.2 = 3.3 percent. We will report the 95 percent confidence
+interval and say which losses it rules out. With an estimate of zero, it
+rules out losses larger than 2.3 percent. Approval dates from 20 towns
+are too few for a test, so we only describe sale prices around each
+approval.
+
+## 5. Threats to validity
+
+Sections 1 to 4 assume the design works. This section says what could
+make the estimate wrong, where it applies and what it cannot tell.
+
+The main threat is selection into treatment, which would push our
+estimate toward a larger loss. Selection here means that the inner rings
+differ because of where developers build. The site described in section
+2 is often farmland at the edge of a village. Sale prices there may
+already have grown more slowly than sale prices 2 to 5 kilometers away,
+closer to the village. The solar farm would then take the blame for a
+slowdown already under way. The event study in section 4 checks for
+this. If the two rings drifted apart before the openings, we will report
+it by February 12. The design then cannot separate the solar farm from
+its site.
+
+Two lesser threats push the estimate toward zero, and each has its own
+check. A solar farm may also lower sale prices 2 to 5 kilometers away.
+The outer ring would then be partly treated, and the gap between the
+rings would understate the loss. We check this by moving the outer ring
+to 3 to 5 kilometers. The homes that sell after a solar farm opens may
+also differ from those that sold before. Owners of the homes closest to
+the panels, for example, may wait to sell. We check this with repeat
+sales of the same home, as Gaur and Lang (2023) do.
+
+Our answer applies to solar farms of 1 to 25 megawatts in upstate towns,
+the solar farms that planning boards approve. It leaves out the suburbs
+of New York City. It also leaves out solar farms of 25 megawatts or
+more, which a state office approves. It covers solar farms that opened
+from 2016 to 2023. Developers may site or screen later solar farms
+differently, after boards learned from the earlier ones.
+
+Sale prices measure what buyers will pay, which leaves out what a solar
+farm costs owners who do not sell. An owner who stays may lose a view
+with no sale to record it. The design also cannot say which feature
+causes a loss: the view, the lost open land or the noise of
+construction. A board would want to know, since screening rules address
+only the view. Our weakest step is the approval dates, which depend on
+what each town clerk sends. We keep them because a board needs to know
+whether sale prices move at its own decision.
+
+## 6. Work plan
+
+The last section turns the design into dated tasks for the spring.
+
+We will have first estimates by February 12, early enough to change the
+design if the check in section 5 fails. Table 2 lists each task, its
+output, the member responsible and the date. January goes to the data.
+Ben cleans the sales and counts them by ring, and Carla computes the
+distance from every home to the nearest solar farm. Eva collects the
+approval dates and decides on the plan B by January 15. Dev then runs
+the first estimates and the check before each opening. The checks on the
+outer ring and on repeat sales follow by March 12. Ana assembles the
+draft for the spring course, AEM 6992, by April 23, with every member.
+
+The project needs no review by Cornell's Institutional Review Board
+(IRB) and no data-use agreement. We told the IRB office that we drop
+owner names when we load the sales file. On November 13 it decided that
+the project is not human participants research. The sales records come
+under Cornell's subscription to Dewey, and the other sources are public.
+We keep the sales file on Cornell's storage and share no file that holds
+an address.
+
+| Task | Output | Member | By |
+|:--|:--|:--|:--|
+| Sales near the 431 solar farms | Cleaned file, with counts by ring | Ben | Jan 22 |
+| Distances | Distance from every home to the nearest solar farm | Carla | Jan 22 |
+| Approval dates | Dates from at least 15 towns, or plan B | Eva | Jan 15 |
+| First estimates | Event study and the check before each opening | Dev | Feb 12 |
+| Checks | Outer ring at 3 to 5 kilometers, and repeat sales | Dev and Ben | Mar 12 |
+| Approval description | Sale prices around each approval date | Eva and Carla | Mar 26 |
+| Report | Draft for AEM 6992 | Ana, with every member | Apr 23 |
+
+: Work plan for the spring {#tbl-plan}
+
+```{=typst}
+#pagebreak()
+```
+
+## References
+
+Baker, A., B. Callaway, S. Cunningham, A. Goodman-Bacon and P. H. C.
+Sant'Anna (2026). Difference-in-differences designs: A practitioner's
+guide. *Journal of Economic Literature* 64: 498–557.
+<https://doi.org/10.1257/jel.20251650>
+
+Elmallah, S., B. Hoen, K. S. Fujita, D. Robson and E. Brunner (2023).
+Shedding light on large-scale solar impacts: An analysis of property
+values and proximity to photovoltaics across six U.S. states. *Energy
+Policy* 175: 113425. <https://doi.org/10.1016/j.enpol.2023.113425>
+
+Fujita, K. S., Z. H. Ancona, L. A. Kramer, M. M. Straka, T. E. Gautreau,
+C. P. Garrity, D. Robson, J. E. Diffendorfer and B. Hoen (2023). United
+States Large-Scale Solar Photovoltaic Database, version 4.0, April 2026.
+U.S. Geological Survey data release. <https://doi.org/10.5066/P9IA3TUS>
+
+Gaur, V. and C. Lang (2023). House of the rising sun: The effect of
+utility-scale solar arrays on housing prices. *Energy Economics* 122:
+106699. <https://doi.org/10.1016/j.eneco.2023.106699>
+
+New York State Department of Public Service (n.d.). ORES frequently
+asked questions. <https://dps.ny.gov/node/29636>
+
+## AI disclosure
+
+**Tools.** Claude (claude.ai).\
+**Used for.** Checking the arithmetic of the minimum detectable effect. Marking sentences longer than 25 words in our draft.\
+**Checked.** We took the standard error from Table 4 of Elmallah et al. (2023) ourselves and redid the arithmetic by hand. We rewrote each marked sentence ourselves. We put no Dewey data into the tool.

@@ -12,7 +12,8 @@ editor:
 This guide goes with [meeting 10](../sessions/10-writing.qmd). Use it
 for the proposal outline, due December 4, and for the written
 proposal, due December 14. The checklist at the end is the one to run
-before you submit.
+before you submit. The [proposal brief](proposal.qmd) gives the format
+of both, with worked examples.
 :::
 
 The proposal is graded against the syllabus's [required
@@ -177,25 +178,26 @@ Social Science Research Council, a US funder of social science
 ([Przeworski and
 Salomon](https://law.uga.edu/sites/default/files/OnTheArtOfWritingProposals_SocialScienceResearchCouncilCompetiotions.pdf)).
 Preliminary evidence is optional; use it only to show that the data
-exist and can answer the question. The sections follow the course's
-required headings, from the syllabus, in this order:
+exist and can answer the question. The proposal has six sections, in
+this order:
 
-1. Research problem
-2. Practical justification
-3. What is already known
-4. Conceptual model
-5. Methodological approach
-6. Study sample
-7. Data and access
-8. Internal validity
-9. External validity
-10. Limitations and self-critique
-11. Work plan
-12. Research ethics
-13. References
+1. **Introduction.** The broad problem, the research question, the
+   approach and the data, the closest studies.
+2. **Conceptual framework.** The causal graph and the arrow your design
+   estimates.
+3. **Setting and data.** The sample, the data and your access to them.
+4. **Empirical strategy.** The regression, its identifying assumption
+   and the minimum detectable effect.
+5. **Threats to validity.** The main threat and its check, where the
+   answer applies, and what the design cannot tell.
+6. **Work plan.** Tasks, dates and the member responsible, then the
+   IRB and data-use status.
 
-In the outline, each heading becomes topic sentences in order, with
-the evidence listed under each.
+The references and the AI disclosure follow. The six sections cover the
+thirteen items the syllabus requires. The [proposal
+brief](proposal.qmd#what-the-documents-must-contain) shows where each
+one goes. In the outline, each section becomes topic sentences in
+order, with the evidence listed under each.
 
 ### A policy or business memo
 
@@ -462,7 +464,7 @@ meeting 5 asked you to plan code. There are three passes, and each
 starts only when the one before it is finished.
 
 1. **Sections.** List the headings the document needs, in order. For
-   the proposal they are the thirteen required headings. For a paper,
+   the proposal they are the six sections in section 3. For a paper,
    start from the schematic in section 3.
 2. **Outline.** Under each heading, write one bullet per paragraph.
    Each bullet holds the topic sentence, written out in full, and the
@@ -510,7 +512,7 @@ would have given three bullets.
 ::: {.callout-tip appearance="simple" collapse="true"}
 ## Practice: outline your proposal
 
-Write the proposal's thirteen headings. Under each, write one bullet
+Write the proposal's six section headings. Under each, write one bullet
 per paragraph: the topic sentence in full, then the evidence it will
 point to. Count the bullets, multiply by 150, and compare the total
 with the page limit. Cut bullets until it fits, then read the topic
@@ -525,8 +527,10 @@ Run it on the outline before December 4, and again on the proposal.
       words, with no acronyms.
 - [ ] Page one answers the three questions: what we will learn, why it
       is worth knowing, and how we will know the answer is right.
-- [ ] The first paragraph is a short funnel that ends on your question.
-- [ ] The sections follow the thirteen required headings, in order.
+- [ ] The first paragraph is a funnel from the broad problem to what is
+      missing, and the second paragraph opens with your question.
+- [ ] The six sections are in order, and they cover the thirteen
+      required items.
 - [ ] The outline has a bullet for every paragraph, with its topic
       sentence and its evidence.
 - [ ] Every paragraph opens with its point, except the opening funnel.

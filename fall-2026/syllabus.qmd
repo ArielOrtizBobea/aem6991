@@ -293,6 +293,11 @@ conceptual model · methodological approach · study sample · **data and
 access** · internal validity · external validity · **limitations and
 self-critique** · work plan · research ethics · references.
 
+This semester the outline and the proposal arrange these thirteen items
+in six sections, in the order of an empirical paper. The [proposal
+brief](handouts/proposal.qmd#what-the-documents-must-contain) shows
+where each one goes.
+
 | | |
 |:--|:--|
 | **Excellent** | Every heading is answered from your own project. The claim is in the first sentence. The evidence supports it. Somebody outside your team could act on it. |

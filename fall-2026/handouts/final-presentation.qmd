@@ -19,7 +19,8 @@ December 14 and is graded separately.
 
 **Your detailed proposal outline is due on Canvas two days later, on
 Friday, December 4, by 11:59 pm.** I give feedback on the talk and on the outline together in the days
-that follow, so that you can use both when you write the proposal.
+that follow, so that you can use both when you write the proposal. The [proposal brief](proposal.qmd) describes the
+outline and the written proposal, with two worked examples.
 
 ## The assignment in brief
 
@@ -48,11 +49,14 @@ Present as you would in a seminar room. The listener is an expert in
 research design who has never seen your setting or your data. They
 decide three things.
 
-| The expert asks | Proposal headings that answer it |
+| The expert asks | Proposal sections that answer it |
 |:--------------------|:--------------------------|
-| **Importance.** Is the question worth answering? | Research problem · practical justification · what is already known |
-| **Soundness.** Will the approach answer it? | Conceptual model · methodological approach · internal validity · external validity · limitations and self-critique |
-| **Feasibility.** Can this team carry it out in the spring? | Study sample · data and access · work plan · research ethics |
+| **Importance.** Is the question worth answering? | 1. Introduction |
+| **Soundness.** Will the approach answer it? | 2. Conceptual framework · 4. Empirical strategy · 5. Threats to validity |
+| **Feasibility.** Can this team carry it out in the spring? | 3. Setting and data · 6. Work plan |
+
+The [proposal brief](proposal.qmd#what-the-documents-must-contain)
+describes each section.
 
 ## How it is graded
 

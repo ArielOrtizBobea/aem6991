@@ -1,0 +1,303 @@
+---
+pagetitle: "AEM 6991 · Example proposal outline, solar farms"
+toc: false
+format:
+  # As in the project description examples: the web page carries the team
+  # line as its title, and the PDF carries it as the plain lines a student
+  # would type.
+  html:
+    title: "Team X · Do solar farms lower nearby home prices in upstate New York?"
+    subtitle: "Ana Torres, Ben Mwangi, Carla Novak, Dev Raman, Eva Lindqvist"
+  typst:
+    output-file: Team-X_proposal-outline.pdf
+    papersize: us-letter
+    margin:
+      x: 1in
+      y: 1in
+    fontsize: 11pt
+    include-in-header:
+      - text: |
+          #set text(font: ("Calibri", "Helvetica Neue", "Arial"))
+          #show table: set text(size: 9pt)
+          #show table.cell: set par(justify: false)
+          #show table.cell: set text(hyphenate: false)
+          #show figure: set block(breakable: true)
+          #show link: set text(fill: rgb("#0b5394"))
+format-links:
+  - html
+  - format: typst
+    text: "The PDF as submitted"
+    icon: file-pdf
+editor:
+  markdown:
+    wrap: 72
+---
+
+::: {.content-visible when-format="typst"}
+**Team X · Do solar farms lower nearby home prices in upstate New York?**\
+Ana Torres, Ben Mwangi, Carla Novak, Dev Raman, Eva Lindqvist
+:::
+
+::: {.content-visible when-format="html"}
+::: {.callout-note appearance="simple"}
+**This is a hypothetical example.** It carries forward the team of the
+[solar farm project description](project-description-example-solar.qmd).
+The team, its members, the dates of its work and what each town clerk
+sent are invented. The data sources, the studies and every number taken
+from them are real. The minimum detectable effect in section 4 is
+computed from the closest study's published standard error. It follows
+the [instructions](proposal.qmd) section by section. The [Target
+example](proposal-outline-example-target.qmd) does the same for a
+company's question. The [PDF](Team-X_proposal-outline.pdf) is the file
+as the team would submit it. The [proposal](proposal-example-solar.qmd) is this outline written out, one paragraph per bullet.
+:::
+:::
+
+**Format.** Each bullet is one paragraph of the proposal, written as
+its topic sentence. The sub-bullets under it are the details that
+paragraph will use.
+
+**Length.** 16 bullets, so the proposal will have 16 paragraphs. At 150
+words each that is about 2,400 words, plus Tables 1 and 2 and Figure 1.
+That fits the five pages.
+
+**Changed since the project description.** The test at the date each
+town approved its farm is now a description of prices around that
+date. Section 4 explains why. We recorded the change in our decision
+log on November 20.
+
+## 1. Introduction
+
+- Solar farms are spreading across upstate New York, and their effect
+  on the prices of nearby homes has not been measured there.
+  - This is the funnel paragraph. It opens on the broad problem and
+    ends on what is missing.
+  - Why it matters: 431 farms of 1 to 25 megawatts began operating
+    upstate from 2016 to 2023, by our count in the farm database. Large
+    solar farms were over 60 percent of the new solar capacity in the
+    United States in 2021 (Elmallah et al. 2023).
+  - Local support for a farm depends on what residents expect it to do
+    to home values, in the surveys Elmallah et al. cite. Town planning
+    boards approve farms under 25 megawatts, which are most of the
+    state's farms (New York State Department of Public Service, n.d.).
+  - Who acts on the answer: a planning board sets how far a farm must
+    sit from homes. If nearby homes lose value, it sets the setback
+    where the loss fades and requires screening inside it. If they lose
+    nothing, a longer setback takes land from the project and costs the
+    town the farm's tax payments for no gain.
+  - What is missing: the published estimates come from other states,
+    and they differ from state to state.
+- Does a new solar farm lower the sale prices of homes within one
+  kilometer of it in upstate New York?
+  - We expect homes within one kilometer to sell for 1 to 3 percent
+    less once the farm operates, relative to homes 2 to 5 kilometers
+    from the same farm. The range comes from the two closest studies.
+  - We are wrong if prices near and far move together after the farm
+    opens.
+  - A loss of 1 percent within one kilometer is the smallest that would
+    change a board's decision. It is our minimum relevant effect. This
+    is our judgment, and we say so in the text.
+- We compare the change in sale prices within one kilometer of each of
+  431 farms, from before it opened to after, with the change 2 to 5
+  kilometers from the same farm.
+  - The design is difference-in-differences. Section 4 gives the
+    regression and its identifying assumption.
+  - The data are every sale of a single-family home within 5 kilometers
+    of those farms from 2012 to 2025, and a public database of the
+    farms. We hold both files.
+  - An event study shows whether prices near and far drifted apart
+    before each farm opened. This check is how we will know whether the
+    comparison is valid.
+- The two closest studies find that homes near a solar farm sell for
+  1.5 to 3.6 percent less, and neither covers New York.
+  - Elmallah et al. (2023) studied 1,522 projects and about 1.8 million
+    sales in California, Connecticut, Massachusetts, Minnesota, North
+    Carolina and New Jersey. Homes within half a mile sold for 1.5
+    percent less than homes 2 to 4 miles away, with a standard error of
+    0.63 (Table 4, column 1).
+  - Their design is difference-in-differences with one comparison for
+    each project, stacked together. From half a mile to one mile the
+    loss is 0.8 percent. From one to two miles there is no measurable
+    effect.
+  - Their estimate differs by state, from −5.8 percent in North
+    Carolina to +0.9 percent in California (Table 5). The effect
+    differs too much across states for a New York town to borrow
+    another state's estimate.
+  - Gaur and Lang (2023) studied Massachusetts and Rhode Island. Homes
+    within 0.6 miles lost 1.5 to 3.6 percent of their value after a
+    farm was built, mostly where it replaced farmland or forest in
+    rural areas. Their design is difference-in-differences and repeat
+    sales.
+  - What we add: the first estimate for upstate New York, where towns
+    decide, for the farms those towns decide on.
+
+## 2. Conceptual framework
+
+- A farm can lower nearby prices through the view of the panels and the
+  loss of open land, but the place where developers build it can
+  produce the same pattern on its own.
+  - Figure 1, our causal graph from meeting 2, revised. Farm → view and
+    land use → price. Cheap flat land near power lines → farm site, and
+    the same land → slower price growth nearby.
+  - Our design estimates the arrow from the farm to the price. The path
+    through the choice of site is the main threat in section 5.
+
+**Figure 1.** *Where a farm is built affects nearby prices through two
+paths.* The causal graph, drawn with the four boxes above.
+
+## 3. Setting and data
+
+- The sample is every arm's-length sale of a single-family home from
+  2012 to 2025 within 5 kilometers of the 431 solar farms of 1 to 25
+  megawatts that began operating in upstate New York from 2016 to 2023.
+  - Upstate means outside New York City, Long Island, Westchester and
+    Rockland. These are the farms that town planning boards approve.
+  - We drop sales between family members and homes sold twice within
+    a year.
+  - Ben gives the count of sales in each ring in the proposal, from the
+    extract described on November 6.
+- We hold the sales records and the farm database, and 11 of the 20
+  town clerks have sent their approval dates.
+  - Table 1, below.
+  - In the sales records we checked that price, date, coordinates,
+    floor area and year built are present for every year from 2012.
+  - Plan B, unchanged: if fewer than 15 towns have sent dates by
+    January 15, we drop the description of prices at approval.
+
+**Table 1. Data and access, as of November 30**
+
+| Dataset | Holder | Unit and period | Variables we need | Access time | Status |
+|:--|:--|:--|:--|:--|:--|
+| Real Estate Transaction Data (ATTOM) | Dewey, through Cornell's subscription | Sale, 2012–2025 | Price, date, location, size, year built, property type | Days | File opened Oct 16. Described Nov 6 |
+| U.S. Large-Scale Solar Photovoltaic Database, version 4.0 | U.S. Geological Survey and Berkeley Lab, public | Farm, operating through 2025 | Outline, capacity, first year of operation | Now | File opened Oct 12 |
+| Planning board minutes | Town clerks, public | Board meeting | Date each farm was approved | Weeks | Dates received from 11 of 20 towns by Nov 25 |
+
+## 4. Empirical strategy
+
+- We regress the logarithm of the sale price on an indicator for a home
+  within one kilometer of a farm that has opened, and its coefficient
+  answers the question.
+  - Unit: one sale of a single-family home. Outcome: the logarithm of
+    the sale price.
+  - Treatment: the farm operating within 1 kilometer before the sale.
+    We drop homes 1 to 2 kilometers away, where Elmallah et al. still
+    find a loss, and sales in the two years before each farm opens.
+  - Controls: fixed effects for each farm by ring and for each farm by
+    year, and the size and age of the home.
+  - Farms open in different years, so we estimate the effect year by
+    year around each farm's own opening, which is an event study. We
+    stack one comparison per farm, as Elmallah et al. do, so that a farm
+    that opened earlier never serves as a control (Baker et al. 2026).
+- The coefficient measures the farm's effect if, without the farm,
+  prices within one kilometer would have followed the same trend as
+  prices 2 to 5 kilometers away.
+  - This is the identifying assumption.
+  - Both rings surround the same farm. The fixed effects for each farm
+    by year remove any change in prices that the two rings share.
+  - The event study shows whether near and far prices drifted apart in
+    the years before each farm opened. Section 5 gives the main threat
+    to the assumption.
+- With 431 farms our design can detect a loss of about 3 percent, which
+  is larger than our minimum relevant effect of 1 percent.
+  - Elmallah et al. report a standard error of 0.63 percent from 1,522
+    projects, clustered by project. If the standard error grows with
+    the square root of the smaller number of farms, ours is 0.63 ×
+    √(1,522 / 431) = 1.2 percent.
+  - The minimum detectable effect is 2.8 standard errors (meeting 7),
+    so 2.8 × 1.2 = 3.3 percent. Our ring of 1 kilometer is wider than
+    their half mile, so we expect more sales near each farm and a
+    slightly smaller number.
+  - We will therefore report the 95 percent confidence interval and
+    state which losses it rules out. With an estimate of zero, it rules
+    out losses larger than about 2.3 percent.
+  - The approval test covers only the farms in 20 towns, so its
+    standard error is larger still. We report prices around the
+    approval date as a description and test nothing there.
+
+## 5. Threats to validity
+
+- The main threat is selection into treatment through the choice of
+  site, which would push our estimate toward a larger loss.
+  - Developers choose cheap flat land near power lines, often farmland
+    at the edge of a village. Prices there may already have been growing
+    more slowly than prices 2 to 5 kilometers away, closer to the
+    village.
+  - Check: the event study in section 4. If near and far prices drifted
+    apart before the farms opened, we report by February 12 that the
+    design cannot separate the farm from the place.
+- Two lesser threats push the estimate toward zero, and each has its
+  own check.
+  - A farm may also lower prices 2 to 5 kilometers away, so the
+    comparison ring is partly treated. Check: move the comparison ring
+    to 3 to 5 kilometers.
+  - The homes that sell after a farm opens may differ from those that
+    sold before. Check: repeat sales of the same home, as Gaur and
+    Lang (2023) do.
+- Our answer applies to farms of 1 to 25 megawatts in upstate towns,
+  the farms that planning boards approve.
+  - It does not apply to farms of 25 megawatts or more, which the
+    state's Office of Renewable Energy Siting approves, or to the
+    suburbs of New York City.
+  - It applies to the farms that opened from 2016 to 2023. Farms that
+    opened later may be sited or screened differently.
+- Sale prices measure what buyers will pay, which leaves out what the
+  farm costs owners who do not sell.
+  - The design cannot say whether the loss comes from the view, the
+    lost open land or the noise of construction.
+  - Our weakest step is the approval dates. We keep them because a
+    board needs to know whether prices move at its own decision.
+
+## 6. Work plan
+
+- We have first estimates by February 12, early enough to change the
+  design if the check in section 5 fails.
+  - Table 2, below. Each row names the member responsible.
+  - Plan B, as in section 3, with its date of January 15.
+- The project needs no IRB application and no data-use agreement.
+  - The IRB office decided on November 13 that the project is not
+    human participants research, after we said we drop owner names when
+    we load the file.
+  - Every source is public or covered by Cornell's Dewey subscription.
+    We keep the sales file on Cornell's storage and share no file that
+    holds an address.
+
+**Table 2. Work plan for the spring**
+
+| Task | Output | Member | By |
+|:--|:--|:--|:--|
+| Sales near the 431 farms | Cleaned file, with counts by ring | Ben | Jan 22 |
+| Distances | Distance from every home to the nearest farm | Carla | Jan 22 |
+| Approval dates | Dates from at least 15 towns, or plan B | Eva | Jan 15 |
+| First estimates | Event study and the check before each farm opened | Dev | Feb 12 |
+| Checks | Outer ring at 3 to 5 kilometers, and repeat sales | Dev and Ben | Mar 12 |
+| Approval description | Prices around each approval date | Eva and Carla | Mar 26 |
+| Report | Draft for AEM 6992 | Ana, with every member | Apr 23 |
+
+## References
+
+Baker, A., B. Callaway, S. Cunningham, A. Goodman-Bacon and P. H. C.
+Sant'Anna (2026). Difference-in-differences designs: A practitioner's
+guide. *Journal of Economic Literature* 64: 498–557.
+<https://doi.org/10.1257/jel.20251650>
+
+Elmallah, S., B. Hoen, K. S. Fujita, D. Robson and E. Brunner (2023).
+Shedding light on large-scale solar impacts: An analysis of property
+values and proximity to photovoltaics across six U.S. states. *Energy
+Policy* 175: 113425.
+<https://doi.org/10.1016/j.enpol.2023.113425>
+
+Gaur, V. and C. Lang (2023). House of the rising sun: The effect of
+utility-scale solar arrays on housing prices. *Energy Economics* 122:
+106699. <https://doi.org/10.1016/j.eneco.2023.106699>
+
+New York State Department of Public Service (n.d.). ORES frequently
+asked questions. <https://dps.ny.gov/node/29636>
+
+## AI disclosure
+
+**Tools.** Claude (claude.ai).\
+**Used for.** Checking the arithmetic of the minimum detectable effect.
+Checking that every section has its bullets.\
+**Checked.** We took the standard error from Table 4 of Elmallah et
+al. (2023) ourselves and redid the arithmetic by hand. We put no Dewey
+data into the tool.
